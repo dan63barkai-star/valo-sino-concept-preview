@@ -11,7 +11,7 @@
 :root{
   --bg:#f4efe4; --ink:#1c2230; --navy:#152238; --gold:#a9823f; --burgundy:#5c1f2a;
   --gold-on-light:#7a5c26; --gold-on-dark:#d9b872;
-  --navy-soft:#4f6075; --burgundy-soft:#8a4a52; --gold-soft:#f0d9a8; --muted-soft:#ece2d2;
+  --sage:#43604f; --taupe:#4f4234; --gold-soft:#f0d9a8; --muted-soft:#ece2d2;
   --line: rgba(28,34,48,.16);
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -83,13 +83,13 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:26px 0
 .feature-list p{font-size:14px;color:#4a4536}
 
 /* statement - the sourcing/quality message, on burgundy */
-.statement{background:var(--burgundy-soft);color:#f4efe4;text-align:center;padding:110px 0}
+.statement{background:var(--sage);color:#f4efe4;text-align:center;padding:110px 0}
 .statement .kicker{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-soft);margin-bottom:22px}
 .statement p{font-family:'Cormorant',serif;font-weight:400;font-size:clamp(26px,3.2vw,42px);max-width:920px;margin:0 auto;line-height:1.5;text-wrap:balance}
 .statement .fine{font-family:'EB Garamond',serif;font-size:16px;color:var(--muted-soft);margin-top:28px;max-width:600px;margin-inline:auto}
 
 /* values */
-.values{background:var(--navy-soft);color:#f4efe4}
+.values{background:var(--taupe);color:#f4efe4}
 .vgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:40px;text-align:center}
 @media (max-width:900px){.vgrid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:539px){.vgrid{grid-template-columns:1fr}}
